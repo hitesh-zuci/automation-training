@@ -1,0 +1,13 @@
+Feature: API Authentication
+
+  Background:
+    Given the API base URL is configured
+
+  Scenario: Successfully retrieve an access token
+    When I request an access token using valid client credentials
+    Then the response status should be 200
+    And the response should contain an access token
+
+  Scenario: Reject invalid client credentials
+    When I request an access token using invalid client credentials
+    Then the response status should be 401
