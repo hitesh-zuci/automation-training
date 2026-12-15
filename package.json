@@ -4,7 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test:bdd": "cucumber-js --import tsx --import './automation/playwright-api/features/support/**/*.ts' --import './automation/playwright-api/features/step-definitions/**/*.ts' './automation/playwright-api/features/**/*.feature'"
+"test:bdd": "node --import tsx ./node_modules/@cucumber/cucumber/bin/cucumber.js --import './automation/playwright-api/features/support/**/*.ts' --import './automation/playwright-api/features/step-definitions/**/*.ts' './automation/playwright-api/features/**/*.feature'"
+
   },
   "keywords": [],
   "author": "",

@@ -25,6 +25,11 @@ export class AuthClient {
                 Authorization: `Bearer ${token}`
 }
         });
-        return validation;
+        // return validation;
+        return {
+            status:validation.status(),
+            body: await validation.json(),
+            Headers: validation.headers()
+        }
     }
 }

@@ -7,7 +7,7 @@ import 'dotenv/config'
 test('POST - get access token', async ({ authClient }) => {
     const response = await authClient.getToken(
         {
-            client_id: process.env.CLIENT_ID,
+            client_id: process.env.CLIENT_ID!,
             client_secret: process.env.CLIENT_SECRET!,
             grant_type: 'client_credentials'
         }
@@ -21,7 +21,7 @@ test('POST - get access token', async ({ authClient }) => {
     const validation = await authClient.tokenVali(token);
 
     // console.log(validation.headers());
-    expect(validation.status()).toBe(200);
+    expect(validation.status).toBe(200);
 });
 test('GET - validate access token', async ({ authenticatedRequest }) => {
     const response = await authenticatedRequest.get('/v1/utils/oauth/protected');

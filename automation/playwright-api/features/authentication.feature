@@ -11,3 +11,7 @@ Feature: API Authentication
   Scenario: Reject invalid client credentials
     When I request an access token using invalid client credentials
     Then the response status should be 401
+ 
+ Scenario: Invalid acces token
+ When I access a protected endpoint without token
+ Then the response status should be 401
