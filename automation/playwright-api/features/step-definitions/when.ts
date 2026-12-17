@@ -18,11 +18,7 @@ When(
             client_secret: process.env.CLIENT_SECRET!,
             grant_type: 'client_credentials'
         };
-console.log({
-    oauth: !!process.env.OAUTH,
-    clientId: !!process.env.CLIENT_ID,
-    clientSecret: !!process.env.CLIENT_SECRET
-});
+
         this.result = await this.authClient.getToken(creds);
         this.token =this.result.body.access_token;
     }
