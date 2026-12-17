@@ -26,19 +26,19 @@ test('POST - get access token', async ({ authClient }) => {
 test('GET - validate access token', async ({ authenticatedRequest }) => {
     const response = await authenticatedRequest.get('/v1/utils/oauth/protected');
     expect(response.status()).toBe(200);
-const responseBody=await response.json();
+    const responseBody = await response.json();
 
-const ajv = new Ajv();
-const validate = ajv.compile(authSchema);
-const isValid = validate(responseBody);
+    const ajv = new Ajv();
+    const validate = ajv.compile(authSchema);
+    const isValid = validate(responseBody);
 
-expect(isValid).toBe(true);
+    expect(isValid).toBe(true);
 
-expect(response.headers()['content-type']).toContain('application/json');
-expect(responseBody).toBeTruthy();
-console.log(responseBody,response.headers());
-expect(responseBody.authenticated).toBe(true);
-expect(response.headers()).toHaveProperty('x-sondahub-version');
-console.log('cache',response.headers()['cache-control']);
-// expect(response.headers()['cache-control']).tobe
+    expect(response.headers()['content-type']).toContain('application/json');
+    expect(responseBody).toBeTruthy();
+    console.log(responseBody, response.headers());
+    expect(responseBody.authenticated).toBe(true);
+    expect(response.headers()).toHaveProperty('x-sondahub-version');
+    console.log('cache', response.headers()['cache-control']);
+    // expect(response.headers()['cache-control']).tobe
 });

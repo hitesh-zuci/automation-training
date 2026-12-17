@@ -20,6 +20,14 @@ When(
         };
 
         this.result = await this.authClient.getToken(creds);
+        this.token =this.result.body.access_token;
+    }
+);
+
+When(
+    'I access a protected endpoint with a valid token',
+    async function (this: CustomWorld) {
+        this.result = await this.authClient.tokenVali(this.token);
     }
 );
 

@@ -1,0 +1,1000 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "api-authentication;successfully-retrieve-an-access-token",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Successfully retrieve an access token",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 22400333
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 142791
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 362449875
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I request an access token using valid client credentials",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:10"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1054041
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 251958
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the response should contain an access token",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:11"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1233749
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "api-authentication;reject-invalid-client-credentials",
+        "keyword": "Scenario",
+        "line": 11,
+        "name": "Reject invalid client credentials",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 568250
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 32582
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 258606583
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 12,
+            "name": "I request an access token using invalid client credentials",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:34"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 277332
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 13,
+            "name": "the response status should be 401",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1067749
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "api-authentication;invalid-acces-token",
+        "keyword": "Scenario",
+        "line": 15,
+        "name": "Invalid acces token",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 680916
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 41832
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 246181459
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "I access a protected endpoint without token",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:49"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 642875
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 17,
+            "name": "the response status should be 401",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1665582
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "api-authentication;access-protected-endpoint-with-valid-token",
+        "keyword": "Scenario",
+        "line": 20,
+        "name": "Access protected endpoint with valid token",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1415750
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 78042
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 103658417
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 21,
+            "name": "I request an access token using valid client credentials",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:10"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 59323333
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "I access a protected endpoint with a valid token",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:27"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 626500
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1734417
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@token200",
+            "line": 19
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "api-authentication",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "API Authentication",
+    "tags": [],
+    "uri": "automation/playwright-api/features/authentication.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "crud-operations;retrieve-a-user",
+        "keyword": "Scenario",
+        "line": 6,
+        "name": "Retrieve a user",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1181958
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 53834
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 315692166
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "I send a GET request for user 1",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 420040
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1129458
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;create-a-user",
+        "keyword": "Scenario",
+        "line": 10,
+        "name": "create a user",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 713416
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 36957
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 982323667
+            },
+            "arguments": [
+              {
+                "rows": [
+                  {
+                    "cells": [
+                      "name",
+                      "John Doe"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "username",
+                      "johndoe"
+                    ]
+                  },
+                  {
+                    "cells": [
+                      "email",
+                      "john@example.com"
+                    ]
+                  }
+                ]
+              }
+            ],
+            "keyword": "When ",
+            "line": 11,
+            "name": "I send a POST request to create a user with:",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:61"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 523415
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 15,
+            "name": "the response status should be 201",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1140207
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 16,
+            "name": "the response body should contain",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:19"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1436583
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;update-an-entire-user",
+        "keyword": "Scenario",
+        "line": 18,
+        "name": "Update an entire user",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1164040
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 42916
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2022645791
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 19,
+            "name": "I send a PUT request to update user 1",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:67"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 581458
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 20,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1474250
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;partially-update-a-user",
+        "keyword": "Scenario",
+        "line": 22,
+        "name": "Partially update a user",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2073917
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 289082
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 480762915
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 23,
+            "name": "I send a PATCH request to update user 1",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:77"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 819958
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 24,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1666833
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;delete-a-user",
+        "keyword": "Scenario",
+        "line": 26,
+        "name": "Delete a user",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1117250
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 168499
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2255760500
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 27,
+            "name": "I send a DELETE request for user 1",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:85"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 777500
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 28,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1634999
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;retrieve-a-non-existent-user",
+        "keyword": "Scenario",
+        "line": 30,
+        "name": "Retrieve a non-existent user",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1739958
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 164541
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 288748542
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 31,
+            "name": "I send a GET request for user 9999",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 581291
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 32,
+            "name": "the response status should be 404",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1483750
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;retrieve-users-using-different-ids",
+        "keyword": "Scenario Outline",
+        "line": 40,
+        "name": "Retrieve users using different IDs",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1103374
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 75458
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 243043832
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 35,
+            "name": "I send a GET request for user 1",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 567415
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 36,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1500791
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;retrieve-users-using-different-ids",
+        "keyword": "Scenario Outline",
+        "line": 41,
+        "name": "Retrieve users using different IDs",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1793125
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 74500
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 790518625
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 35,
+            "name": "I send a GET request for user 2",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 800250
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 36,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2122249
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "crud-operations;retrieve-users-using-different-ids",
+        "keyword": "Scenario Outline",
+        "line": 42,
+        "name": "Retrieve users using different IDs",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2377000
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 94125
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the API base URL is configured",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/given.ts:4"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 279358874
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 35,
+            "name": "I send a GET request for user 3",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:58"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 731999
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 36,
+            "name": "the response status should be 200",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/then.ts:5"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1918291
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "crud-operations",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "CRUD operations",
+    "tags": [],
+    "uri": "automation/playwright-api/features/crud.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "data-driven-api-testing;create-users-using-external-json-test-data",
+        "keyword": "Scenario",
+        "line": 3,
+        "name": "Create users using external JSON test data",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1326791
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2051543374
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 4,
+            "name": "I create users using external test data",
+            "match": {
+              "location": "automation/playwright-api/features/step-definitions/when.ts:91"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2086125
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "data-driven-api-testing",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Data-driven API testing",
+    "tags": [],
+    "uri": "automation/playwright-api/features/datadriven.feature"
+  }
+]

@@ -18,6 +18,8 @@ export class CustomWorld extends World {
 
    assertions!:Assertions;
    userData!:user; 
+
+   token!:string;
 }
 
 setWorldConstructor(CustomWorld);

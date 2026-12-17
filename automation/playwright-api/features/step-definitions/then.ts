@@ -14,4 +14,6 @@ Then(
         expect(this.result.body.access_token).toBeTruthy();
     }
 );
+
+//validation
 Then('the response body should contain', function () {this.assertions.validate(this.result.body,this.userData);});
